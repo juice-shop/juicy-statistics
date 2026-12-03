@@ -1,10 +1,5 @@
 [
   {
-    "date": "2021-10-08",
-    "totalSpamPRs": 2,
-    "totalSpamIssues": 0
-  },
-  {
     "date": "2021-10-14",
     "totalSpamPRs": 1,
     "totalSpamIssues": 0
@@ -2226,7 +2221,7 @@
   },
   {
     "date": "2026-03-23",
-    "totalSpamPRs": 10,
+    "totalSpamPRs": 9,
     "totalSpamIssues": 0
   },
   {
@@ -2971,7 +2966,7 @@
   },
   {
     "date": "2026-12-02",
-    "totalSpamPRs": 1,
+    "totalSpamPRs": 4,
     "totalSpamIssues": 0
   }
 ]
