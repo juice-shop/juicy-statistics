@@ -1,17 +1,7 @@
 [
   {
-    "date": "2022-03-07",
-    "totalSpamPRs": 1,
-    "totalSpamIssues": 0
-  },
-  {
-    "date": "2022-03-08",
-    "totalSpamPRs": 1,
-    "totalSpamIssues": 0
-  },
-  {
     "date": "2022-03-14",
-    "totalSpamPRs": 2,
+    "totalSpamPRs": 1,
     "totalSpamIssues": 0
   },
   {
@@ -2951,6 +2941,16 @@
   },
   {
     "date": "2026-12-17",
+    "totalSpamPRs": 1,
+    "totalSpamIssues": 0
+  },
+  {
+    "date": "2026-12-18",
+    "totalSpamPRs": 1,
+    "totalSpamIssues": 1
+  },
+  {
+    "date": "2026-12-19",
     "totalSpamPRs": 1,
     "totalSpamIssues": 0
   }
